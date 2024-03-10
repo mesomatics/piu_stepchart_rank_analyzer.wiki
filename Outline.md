@@ -18,6 +18,7 @@
 ### A5. Change Analysis : 저번 달과 이번 달의 비교 분석
  - 상기 A1 - A5 기능의 시간에 따른 변화 (top n개 기준)
  - 변화 폭이 가장 큰 것 산출 (하위권 제외. low sample이라 의미없음)
+ - 특정 레벨 내의 변화 (A4) : e.g. 사다리 걷어차기론
 
 ### A6. New Chart(Song) Analysis : 신곡 관련 분석
  - 신곡 영향도 분석 (업데이트 주)
@@ -30,7 +31,8 @@
  4. 풀숏리를 같은 view로 분석 할 것인가?
 
 
-## Deliverable : Report or Interactive Dashboard
+## Deliverable : Interactive Dashboard
+### Streamlit based
 
 ## Model
 
